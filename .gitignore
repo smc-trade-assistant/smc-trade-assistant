@@ -1,0 +1,20 @@
+/node_modules
+/.next
+/out
+/build
+
+# Claude Code local settings (personal, not project config)
+.claude/
+
+# env files
+.env
+.env.local
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
